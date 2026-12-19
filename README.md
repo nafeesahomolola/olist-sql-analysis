@@ -1,4 +1,3 @@
-# olist-sql-analysis
 # Olist E-commerce Analysis (SQL)
 
 ## Business Question
