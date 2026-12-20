@@ -17,9 +17,9 @@ MySQL (Workbench): JOINs, GROUP BY, CASE WHEN, CTEs, window functions (LAG, SUM 
 - Excluded 2016 from the trend(almost no orders) and included only delivered orders
 
 ## Key Insights
-1. ** Demand is concentrated. ** São Paulo accounts for about 42% of orders, and the top 3 states (SP, RJ, MG) account for about 67%.
-2. **Two routes to revenue.** Health & Beauty leads at $1.26M. Watches & Gifts is second 
-3. **Fast growth, then a plateau.** Monthly revenue grew about 6x during 2017 and peaked at $988k in November 2017 (likely Black Friday). From early 2018, it stayed at about $826k and $978k a month.
+1. **Demand is concentrated.** São Paulo accounts for about 42% of orders, and the top 3 states (SP, RJ, MG) account for about 67%.
+2. **Two routes to revenue.** Health & Beauty leads at R$1.26M. Watches & Gifts is second 
+3. **Fast growth, then a plateau.** Monthly revenue grew about 6x during 2017 and peaked at $988k in November 2017 (likely Black Friday). From early 2018, it stayed at about R$826k and R$978k a month.
 4. **Late delivery hurts satisfaction.** About 8% of delivered orders arrived late. They average a review score of 2.57, against 4.29 for on-time orders.
 5. ** Customers rarely return.**97% of customers placed only one order.
 
